@@ -4,7 +4,7 @@ description: """
    This library formalizes additional tools for AF relations, eg AF lexicographic induction 
    and relational quasi morphisms applied to Wim Veldman's constructive proof of the tree theorem.
 """
-version: "2.2"
+version: "2.3"
 maintainer: ["Dominique Larchey-Wendling (https://github.com/DmxLarchey)"] 
 authors: "Dominique Larchey-Wendling (https://github.com/DmxLarchey)"
 license: "MPL-2.0"
